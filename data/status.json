@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T03:30+09:00",
+ "updatedAt": "2026-12-04T07:18+09:00",
  "sources": {
   "linxas": {
    "price": 26400,
@@ -28,14 +28,14 @@
     }
    ],
    "ok": true,
-   "checkedAt": "2026-12-03T03:30+09:00",
+   "checkedAt": "2026-12-04T07:18+09:00",
    "error": null
   },
   "licasta": {
    "price": 23000,
    "available": true,
    "ok": true,
-   "checkedAt": "2026-12-03T03:30+09:00",
+   "checkedAt": "2026-12-04T07:18+09:00",
    "error": null
   },
   "joylab": {
@@ -43,17 +43,16 @@
    "available": true,
    "outletPrice": 22200,
    "outletAvailable": true,
-   "ok": false,
-   "checkedAt": "2026-12-01T21:10+09:00",
-   "error": "ValueError: joylab parse failed {}",
-   "failedAt": "2026-12-03T03:30+09:00"
+   "ok": true,
+   "checkedAt": "2026-12-04T07:18+09:00",
+   "error": null
   },
   "market": {
-   "yahooLow": 22200,
-   "kakakuLow": 21780,
-   "amazon": 25829,
+   "yahooLow": 21950,
+   "kakakuLow": 21879,
+   "amazon": 26060,
    "ok": true,
-   "checkedAt": "2026-12-03T03:30+09:00",
+   "checkedAt": "2026-12-04T07:18+09:00",
    "error": null
   }
  }
